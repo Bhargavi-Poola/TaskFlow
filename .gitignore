@@ -1,0 +1,34 @@
+# Environment variables
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+.pytest_cache/
+
+# Uploads and logs
+backend/uploads/*
+backend/instance/*
+# Node.js
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Additional environment files
+.env.*
+!.env.example
+frontend/.env
+
+# Python additional files
+*.pyo
+venv/
+.mypy_cache/
+.coverage
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-CORS
+Flask-Limiter
+Flask-WTF
+Flask-Bcrypt
+python-dotenv
+psycopg[binary]
+gunicorn
+pytest
+PyJWT
